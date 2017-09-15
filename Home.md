@@ -5,7 +5,7 @@ Project Collaborators:
 
 Progress:
 Initial Push to github;
-![](https://imgur.com/vmuCBhQ)
+![](https://i.imgur.com/vmuCBhQ.png)
 
 Creation of Repository
 ![](https://imgur.com/tWQph4b)
