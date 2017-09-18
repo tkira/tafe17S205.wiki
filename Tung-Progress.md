@@ -16,3 +16,8 @@ To find the correct symbol, used a site to locate a symbol. http://modernicons.i
 
 ### 4. Committed what I done so far as Progress1. Note: This is very useful as I found a change where a accidentally deleted a file form the project. Right clicking this I was able to revert those changes and restore it back. 
 ![](https://i.imgur.com/PL5eAn0.png)
+
+
+### 5. Adjust the layout of the View and fix all xaml code. (Bindings, names etc.)
+![](https://i.imgur.com/pZaKNby.png)
+
