@@ -21,3 +21,12 @@ To find the correct symbol, used a site to locate a symbol. http://modernicons.i
 ### 5. Adjust the layout of the View and fix all xaml code. (Bindings, names etc.)
 ![](https://i.imgur.com/pZaKNby.png)
 
+
+### 6. Create an Appointment have been completed.
+![](https://i.imgur.com/gzDxRtD.png)
+
+
+### 7. Commit Progress2. Sync to Github
+![](https://i.imgur.com/CuXksfc.png)
+![](https://i.imgur.com/yOkeLMv.png)
+![](https://i.imgur.com/AdSmX5M.png)
