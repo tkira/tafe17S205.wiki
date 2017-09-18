@@ -1,5 +1,6 @@
 # This is rundown of what I have done so far.
-</br>
+
+
 ### 1. Created an new view in view folder and copied most of the XAML code from an existing view(accounts view for mine). Did a few quick changes to fix a few errors.
 ![](https://i.imgur.com/5e6D829.png)
 
