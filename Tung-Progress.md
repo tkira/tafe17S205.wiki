@@ -38,4 +38,4 @@ To find the correct symbol, used a site to locate a symbol. http://modernicons.i
 
 ### 9 Creation of update function. I planned to have the update function work on the same view. So far Iam able to restore event name and date back for editing.
 Small changes: All my stored data are in string form. When brought back into the view, it will be converted. 
-![](https://i.imgur.com/30irySW.png)
+![](https://i.imgur.com/PpDkVpC.png)
