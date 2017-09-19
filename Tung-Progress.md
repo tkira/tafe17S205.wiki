@@ -30,3 +30,7 @@ To find the correct symbol, used a site to locate a symbol. http://modernicons.i
 ![](https://i.imgur.com/CuXksfc.png)
 ![](https://i.imgur.com/yOkeLMv.png)
 ![](https://i.imgur.com/AdSmX5M.png)
+
+
+### 8. Delete function completed.
+![](https://i.imgur.com/Uyw7Kv4.png)
