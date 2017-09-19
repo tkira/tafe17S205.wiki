@@ -44,3 +44,7 @@ Small changes: All my stored data are in string form. When brought back into the
 ### 10. Creation of update function. I finally am able to restore all the data. 
 Changes: I've disable add button and delete button and replace the edit button with a tick when editing. It will change back when saved. 
 ![](https://i.imgur.com/PqrzoYz.png)
+
+
+### 11. Creation of update function completed.
+![](https://i.imgur.com/RKHkx61.png)
