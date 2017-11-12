@@ -1,9 +1,10 @@
 ### Welcome to the tafe17S205 wiki!
 
 # Project Collaborators:
-* Tung Dang
-* Aaron Bloomfield
-* Ye Lin
+AaronBloomfield - feat_PersonalInfo, i.e. need a form to maintain (add, update & delete) personal info.	
+Alexandra Headeche - feat_ContactDetails , i.e. need a form to maintain (add, update & delete) contact Details. 
+TungDang - feat_Appointments,i.e. need a form to maintain (add, update & delete) the appointments. 
+YeLin - feat_ShoppingList,  i.e. need a form to maintain the shopping list 
 
 
 ### Scenario:
