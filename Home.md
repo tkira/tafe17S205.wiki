@@ -1,20 +1,20 @@
 ### Welcome to the tafe17S205 wiki!
 
 # Project Collaborators:
-AaronBloomfield - feat_PersonalInfo, i.e. need a form to maintain (add, update & delete) personal info.	
-TASK 2 -
+AaronBloomfield - feat_PersonalInfo, i.e. need a form to maintain (add, update & delete) personal info.	   
+TASK 2 - Task 1. Deploying an application using ClickOnce.
 
 
 Alexandra Headeche - feat_ContactDetails , i.e. need a form to maintain (add, update & delete) contact Details.  
 TASK 2 -
 
 
-TungDang - feat_Appointments,i.e. need a form to maintain (add, update & delete) the appointments. 
-TASK 2 -
+TungDang - feat_Appointments,i.e. need a form to maintain (add, update & delete) the appointments.   
+TASK 2 - Task 4. Deployig the UWP application.
 
 
-YeLin - feat_ShoppingList,  i.e. need a form to maintain the shopping list 
-TASK 2 -
+YeLin - feat_ShoppingList,  i.e. need a form to maintain the shopping list   
+TASK 2 - Task 4. Deployig the UWP application.
 
 
 ### Scenario:
