@@ -2,12 +2,19 @@
 
 # Project Collaborators:
 AaronBloomfield - feat_PersonalInfo, i.e. need a form to maintain (add, update & delete) personal info.	
+TASK 2 -
+
 
 Alexandra Headeche - feat_ContactDetails , i.e. need a form to maintain (add, update & delete) contact Details.  
+TASK 2 -
+
 
 TungDang - feat_Appointments,i.e. need a form to maintain (add, update & delete) the appointments. 
+TASK 2 -
+
 
 YeLin - feat_ShoppingList,  i.e. need a form to maintain the shopping list 
+TASK 2 -
 
 
 ### Scenario:
