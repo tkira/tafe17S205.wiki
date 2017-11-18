@@ -6,11 +6,11 @@ TASK 2 - Task 1. Deploying an application using ClickOnce.
 
 
 Alexandra Headeche - feat_ContactDetails , i.e. need a form to maintain (add, update & delete) contact Details.  
-TASK 2 -
+TASK 2 - Task 3. Deploying an application using Windows Installer XML (Wix).
 
 
 TungDang - feat_Appointments,i.e. need a form to maintain (add, update & delete) the appointments.   
-TASK 2 - Task 4. Deployig the UWP application.
+TASK 2 - Task 2. Deploying an aplication using  a third party deployment tool such as Install Shield. 
 
 
 YeLin - feat_ShoppingList,  i.e. need a form to maintain the shopping list   
