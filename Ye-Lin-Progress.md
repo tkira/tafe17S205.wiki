@@ -6,6 +6,6 @@ build a page to create and delete Shopping List.
 
 And diplay the shopping list in main page.
 ## Shopping List page.
-![](images.1.png)
+![](tafe17S205 / images / 1.png)
 ## Main page
-![](images/2.png)
+![](tafe17S205 / images / 2.png)
